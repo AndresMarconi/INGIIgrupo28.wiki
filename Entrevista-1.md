@@ -1,13 +1,13 @@
 
-Entrevista
+# Entrevista
 
-Proyecto: HOME SWITCH HOME
-Identificación: 0000001
+# Proyecto: HOME SWITCH HOME
+## Identificación: 0000001
 
-# Preparada por: …Los 3 ases…
-# Fecha de preparación: 18/03/2019
-# Fase en la que se encuentra el proyecto: Fase inicial – captura de requerimientos
-# Documentos a que se hacen referencias: …………………………………………………...
+### Preparada por: …Los 3 ases…
+Fecha de preparación: 18/03/2019
+Fase en la que se encuentra el proyecto: Fase inicial – captura de requerimientos
+Documentos a que se hacen referencias: …………………………………………………...
 Lugar de la entrevista: Facultad de Informática - UNLP
 Fecha/Hora/Duración de la entrevista 18/03/2019 – 18:15 – 30 minutos
 Entrevistado: Roberto Carla Cargo: Gerente de la empresa.
